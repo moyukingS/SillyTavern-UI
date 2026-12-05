@@ -1,6 +1,9 @@
+<<<<<<< HEAD
 allowBuilds:
   esbuild: true
   unrs-resolver: false
+=======
+>>>>>>> 6e0ed22141f4b15a00d288acae17be6190e1f18d
 onlyBuiltDependencies:
   - '@tailwindcss/oxide'
   - esbuild
